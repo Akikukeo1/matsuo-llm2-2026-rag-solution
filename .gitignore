@@ -1,0 +1,12 @@
+*.safetensors
+*.bin
+*.pt
+*.log
+.env*
+questions.json
+submission.json
+resume_search/
+checkpoints/
+training_rows.json
+tokenized.json
+.ipynb_checkpoints/
